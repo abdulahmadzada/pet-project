@@ -18,11 +18,6 @@
 
 (скопируйте из reports/metrics.csv)
 
-## Ключевые выводы
-- (напишите 2–3 вывода по feature_importance.png и EDA)
-
-## Запуск
-См. команды выше. Датасет: Kaggle "Telco Customer Churn" -> data/telco_churn.csv
 
 ## Стек
 Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Joblib
