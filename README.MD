@@ -16,8 +16,5 @@
 | Logistic Regression | 0.7381 | 0.5043 | 0.7834 | 0.6136 | 0.8413 |
 | Random Forest | 0.7658 | 0.5521 | 0.6230 | 0.5854 | 0.8218 |
 
-(скопируйте из reports/metrics.csv)
-
-
 ## Стек
 Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Joblib
